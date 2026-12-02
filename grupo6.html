@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Questões R26-R30</title>
+  <link rel="stylesheet" href="resources/estilos.css">
+</head>
+<body>
+<nav>
+  <ul>
+    <li><a href="index.html">Início</a></li>
+    <li><a href="grupo1.html">R1-R5</a></li>
+    <li><a href="grupo2.html">R6-R10</a></li>
+    <li><a href="grupo3.html">R11-R15</a></li>
+    <li><a href="grupo4.html">R16-R20</a></li>
+    <li><a href="grupo5.html">R21-R25</a></li>
+    <li><a href="grupo6.html" class="ativo">R26-R30</a></li>
+  </ul>
+</nav>
+<main>
+<h1>Questões R26 a R30</h1>
+<section id="r26">
+<h2>R26 - Legenda e largura de mensagem</h2>
+<pre><code>a)
+&lt;table&gt;
+    &lt;caption&gt;Estoque de materiais&lt;/caption&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Produto&lt;/th&gt;
+        &lt;th&gt;Quantidade&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Caderno&lt;/td&gt;
+        &lt;td&gt;12&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+
+b) A tabela tem 3 colunas, então colspan deve ser 3:
+&lt;tr&gt;
+    &lt;td colspan=&quot;3&quot;&gt;Resultados sujeitos à revisão&lt;/td&gt;
+&lt;/tr&gt;</code></pre>
+</section>
+<section id="r27">
+<h2>R27 - Modelos de bordas</h2>
+<pre><code>a)
+table {
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+}
+
+b)
+table {
+    border-collapse: separate;
+    border-spacing: 8px;
+}</code></pre>
+</section>
+<section id="r28">
+<h2>R28 - Conteúdo das células</h2>
+<pre><code>a)
+th, td {
+    padding: 10px;
+}
+td.preco {
+    text-align: right;
+}
+
+b)
+tbody td:nth-child(3) {
+    text-align: right;
+    font-weight: bold;
+}</code></pre>
+</section>
+<section id="r29">
+<h2>R29 - Cores de linhas e hover</h2>
+<pre><code>a)
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+tbody tr:hover {
+    background-color: #cfe8ff;
+}
+
+b) Trocar o seletor da segunda regra para tr:hover td:
+td {
+    background-color: white;
+}
+tr:hover td {
+    background-color: yellow;
+}</code></pre>
+</section>
+<section id="r30">
+<h2>R30 - Mesclagem vertical repetida</h2>
+<pre><code>a)
+&lt;table&gt;
+    &lt;tr&gt;&lt;th&gt;Curso&lt;/th&gt;&lt;th&gt;Aluno&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td rowspan=&quot;2&quot;&gt;Informática&lt;/td&gt;
+        &lt;td&gt;Ana&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Bruno&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+
+b) Porque o rowspan=&quot;2&quot; da célula Informática já a faz ocupar também a linha de Bruno. Outra célula com o nome do curso empurraria Bruno para uma terceira coluna e quebraria a estrutura da tabela.</code></pre>
+</section>
+
+</main>
+<footer>IFPI - Internet e Aplicações WEB - Revisão de HTML e CSS</footer>
+</body>
+</html>
